@@ -55,7 +55,7 @@
     "apollo-server": "~2.9.7",
     "isomorphic-fetch": "^2.2.1",
     "pouchdb-md5": "^7.1.1",
-    "qs": "^6.9.0",
+    "qs": "^6.16.1",
     "tslib": "^1.10.0"
   }
 }
